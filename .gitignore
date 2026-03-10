@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+output/
+*.pdf
+*.epub
+*.docx
+.env
+.DS_Store
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+output/
+*.pdf
+*.epub
+*.docx
